@@ -55,9 +55,17 @@ TRACEWIRE 2.0 has been packaged as a local-first application. Operational capabi
 
 This showcase does not claim that the application is a managed cloud service or a production-ready multi-user platform.
 
-## Screenshots and demo
+## Screenshots
 
-Screenshots and a walkthrough will be added here after the final public-facing captures are selected. No placeholder or fabricated product imagery is used.
+### Overview dashboard
+
+![TRACEWIRE overview dashboard](docs/screenshots/02-overview.png)
+
+### Traffic analytics
+
+![TRACEWIRE traffic analytics](docs/screenshots/10-traffic-analytics.png)
+
+These are selected interface captures from the project. The showcase contains presentation images only, not the application implementation.
 
 ## Repository separation
 
