@@ -61,6 +61,18 @@ This showcase does not claim that the application is a managed cloud service or 
 
 ![TRACEWIRE overview dashboard](docs/screenshots/02-overview.png)
 
+### Packet explorer
+
+![TRACEWIRE packet explorer](docs/screenshots/03-packet-explorer.png)
+
+### Detection & alerts
+
+![TRACEWIRE detection and alerts](docs/screenshots/06-detection-alerts.png)
+
+### Digital forensics
+
+![TRACEWIRE digital forensics](docs/screenshots/09-digital-forensics.png)
+
 ### Traffic analytics
 
 ![TRACEWIRE traffic analytics](docs/screenshots/10-traffic-analytics.png)
